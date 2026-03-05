@@ -1,0 +1,5 @@
+.cards__productCard {
+  img {
+    @apply max-h-[420px] object-contain;
+  }
+}

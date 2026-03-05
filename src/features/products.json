@@ -1,0 +1,72 @@
+[
+	{
+		"id": 1,
+		"name": "Laptop Pro 14\"",
+		"price": 18999.99,
+		"stock": 12,
+		"image": "https://placehold.co/150"
+	},
+	{
+		"id": 2,
+		"name": "Mouse Inalámbrico Ergónomico",
+		"price": 499.5,
+		"stock": 45,
+		"image": "https://placehold.co/150"
+	},
+	{
+		"id": 3,
+		"name": "Teclado Mecánico RGB",
+		"price": 1299.99,
+		"stock": 30,
+		"image": "https://placehold.co/150"
+	},
+	{
+		"id": 4,
+		"name": "Monitor 27\" 4K UHD",
+		"price": 7499,
+		"stock": 8,
+		"image": "https://placehold.co/150"
+	},
+	{
+		"id": 5,
+		"name": "Audífonos Bluetooth Noise Cancelling",
+		"price": 2399.99,
+		"stock": 20,
+		"image": "https://placehold.co/150"
+	},
+	{
+		"id": 6,
+		"name": "Disco Duro Externo 2TB",
+		"price": 1599.0,
+		"stock": 25,
+		"image": "https://placehold.co/150"
+	},
+	{
+		"id": 7,
+		"name": "Smartwatch Deportivo",
+		"price": 3299.99,
+		"stock": 18,
+		"image": "https://placehold.co/150"
+	},
+	{
+		"id": 8,
+		"name": "Silla Gamer Ergonómica",
+		"price": 4599.5,
+		"stock": 10,
+		"image": "https://placehold.co/150"
+	},
+	{
+		"id": 9,
+		"name": "Webcam Full HD 1080p",
+		"price": 899.99,
+		"stock": 40,
+		"image": "https://placehold.co/150"
+	},
+	{
+		"id": 10,
+		"name": "Tablet 10\" 128GB",
+		"price": 5999.99,
+		"stock": 15,
+		"image": "https://placehold.co/150"
+	}
+]

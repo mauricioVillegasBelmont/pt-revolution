@@ -1,0 +1,9 @@
+@layer base {
+	button {
+		@apply cursor-pointer;
+		&.disabled,
+		&[disabled] {
+			@apply cursor-auto;
+		}
+	}
+}

@@ -1,0 +1,3 @@
+.loaderPage {
+	@apply w-screen h-screen flex justify-center items-center;
+}
